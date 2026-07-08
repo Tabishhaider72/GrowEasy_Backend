@@ -1,0 +1,7 @@
+export const CRM_STATUS = {
+  NEW: 'NEW',
+  CONTACTED: 'CONTACTED',
+  QUALIFIED: 'QUALIFIED',
+  LOST: 'LOST',
+  WON: 'WON'
+};
